@@ -1,0 +1,236 @@
+// =============================================
+// Archetype Definitions (8+ types)
+// =============================================
+
+export const ARCHETYPES = {
+  euphoric_escapist: {
+    id: 'euphoric_escapist',
+    name: 'The Euphoric Escapist',
+    emoji: '🌈',
+    gradient: 'linear-gradient(135deg, #FF6B6B, #FFE66D)',
+    glowColor: 'rgba(255, 107, 107, 0.4)',
+    desc: 'You chase sonic highs — music is your portal to another dimension. High energy, high emotion, maximum escape velocity.',
+    traits: ['High Energy', 'Emotionally Vivid', 'Festival Soul', 'Peak Chaser'],
+    alterEgo: {
+      name: 'Aurora Blaze',
+      tagline: 'Living at 200 BPM in a 60 BPM world',
+      emoji: '⚡',
+      bio: 'Aurora Blaze doesn\'t just listen to music — they *become* it. Every playlist is a mission statement, every drop a personal manifesto. The world\'s background music? Considered insufficient.',
+      traits: ['🎆 Festival Spirit', '🔥 Emotional Intensity', '🌟 Sonic Optimist', '🎯 Peak Hunter'],
+    },
+    matches: ['energy > 0.75', 'valence > 0.65'],
+  },
+  brooding_poet: {
+    id: 'brooding_poet',
+    name: 'The Brooding Poet',
+    emoji: '🌑',
+    gradient: 'linear-gradient(135deg, #2C3E50, #9B59B6)',
+    glowColor: 'rgba(155, 89, 182, 0.4)',
+    desc: 'You find beauty in darkness. Your playlists are midnight confessions and rain-soaked revelations — depth over superficiality, always.',
+    traits: ['Introspective', 'Lyric-Focused', 'Emotionally Complex', 'Midnight Listener'],
+    alterEgo: {
+      name: 'Void Sinclair',
+      tagline: 'The words they couldn\'t say, you hear in every chord',
+      emoji: '🖤',
+      bio: 'Void Sinclair collects emotional landscapes the way others collect trophies. Every sad song is a mirror, every haunting melody a companion. Beauty lives in the margins.',
+      traits: ['🌑 Darkness Connoisseur', '📖 Lyric Archaeologist', '🌧️ Rain Philosopher', '✨ Beautiful Pain'],
+    },
+    matches: ['valence < 0.4', 'acousticness > 0.45'],
+  },
+  hype_machine: {
+    id: 'hype_machine',
+    name: 'The Hype Machine',
+    emoji: '⚡',
+    gradient: 'linear-gradient(135deg, #F7971E, #FFD200)',
+    glowColor: 'rgba(247, 151, 30, 0.4)',
+    desc: 'Built for the dancefloor, wired for maximum output. You don\'t just listen to music — you activate it. Every song is a reason to move.',
+    traits: ['Maximum BPM', 'Crowd Magnet', 'Movement Addicted', 'Bass-First'],
+    alterEgo: {
+      name: 'Kinetic Rex',
+      tagline: 'Stillness is a foreign language',
+      emoji: '🕺',
+      bio: 'Kinetic Rex arrived at a library once. They left 30 seconds later because the silence was physically uncomfortable. Every surface is a dancefloor, every beat an order to move.',
+      traits: ['💥 Floor Destroyer', '🎉 Hype Architect', '⚡ Energy Vampire', '🎵 Movement Philosopher'],
+    },
+    matches: ['danceability > 0.72', 'energy > 0.72'],
+  },
+  introspective_drifter: {
+    id: 'introspective_drifter',
+    name: 'The Introspective Drifter',
+    emoji: '🌊',
+    gradient: 'linear-gradient(135deg, #667eea, #764ba2)',
+    glowColor: 'rgba(102, 126, 234, 0.4)',
+    desc: 'You inhabit music like a room. Ambient, instrumental, floaty — your listening is a form of meditation, a way of being rather than doing.',
+    traits: ['Ambient Lover', 'Mind Wanderer', 'Texture Seeker', 'Deep Listener'],
+    alterEgo: {
+      name: 'Drift Solaris',
+      tagline: 'Every song is a place to get lost in on purpose',
+      emoji: '🌌',
+      bio: 'Drift Solaris discovered that the space between notes is where meaning lives. Music isn\'t background — it\'s the entire foreground, middle ground, and everything else.',
+      traits: ['🌊 Ambient Architect', '🧘 Sonic Meditator', '🌙 Texture Collector', '✨ Space Dweller'],
+    },
+    matches: ['energy < 0.45', 'instrumentalness > 0.25'],
+  },
+  genre_nomad: {
+    id: 'genre_nomad',
+    name: 'The Genre Nomad',
+    emoji: '🗺️',
+    gradient: 'linear-gradient(135deg, #11998e, #38ef7d)',
+    glowColor: 'rgba(17, 153, 142, 0.4)',
+    desc: 'Labels don\'t apply to you. Your library is a world atlas — one minute K-Pop, next jazz, then metal, then lo-fi. Musical borders are a myth you actively disprove.',
+    traits: ['Eclectic Curator', 'Genre-Agnostic', 'Cultural Explorer', 'Anti-Algorithm'],
+    alterEgo: {
+      name: 'Atlas Nova',
+      tagline: 'Every genre is just home you haven\'t visited yet',
+      emoji: '🌍',
+      bio: 'Atlas Nova doesn\'t have a favorite genre because choosing one would be like choosing a favorite country. Music is geography, and they\'ve got stamps in every passport.',
+      traits: ['🗺️ Sonic Explorer', '🌐 Genre Diplomat', '🎭 Cultural Chameleon', '🔭 Taste Pioneer'],
+    },
+    matches: ['genreDiversity > 7'],
+  },
+  nostalgic_soul: {
+    id: 'nostalgic_soul',
+    name: 'The Nostalgic Soul',
+    emoji: '🕰️',
+    gradient: 'linear-gradient(135deg, #c94b4b, #4b134f)',
+    glowColor: 'rgba(201, 75, 75, 0.4)',
+    desc: 'You believe the best music has already been made. Classics, retro sounds, and timeless artists define your DNA. You\'re the keeper of sonic memory.',
+    traits: ['Classic Loyalist', 'Vintage Collector', 'Timeless Seeker', 'Memory Keeper'],
+    alterEgo: {
+      name: 'Relic Stone',
+      tagline: 'The 70s called — you answered',
+      emoji: '📻',
+      bio: 'Relic Stone owns more vinyl than some museums and will explain why every modern song is secretly borrowing from something better made in 1973. They\'re right, and they know it.',
+      traits: ['📻 Vinyl Devotee', '🎸 Classic Keeper', '⏰ Time Traveler', '🏆 Gold Standard'],
+    },
+    matches: ['isNostalgic'],
+  },
+  underground_curator: {
+    id: 'underground_curator',
+    name: 'The Underground Curator',
+    emoji: '🔭',
+    gradient: 'linear-gradient(135deg, #1a1a2e, #e94560)',
+    glowColor: 'rgba(233, 69, 96, 0.4)',
+    desc: 'You heard them before they blew up. Your taste is a divining rod for undiscovered talent. Mainstream is where music goes to die — you live in the margins.',
+    traits: ['Trend Forecaster', 'Low Popularity Hunter', 'Niche Expert', 'Before It Was Cool'],
+    alterEgo: {
+      name: 'Cipher Vex',
+      tagline: 'If you\'ve heard of them, they\'re already over',
+      emoji: '🔎',
+      bio: 'Cipher Vex discovered three future Grammy winners while they had under 500 monthly listeners. Their playlist is a prophecy. The algorithm hasn\'t caught up yet.',
+      traits: ['🔭 Discovery Engine', '🎯 Talent Radar', '💎 Hidden Gem Hunter', '🚀 Ahead of the Curve'],
+    },
+    matches: ['artistPopularity < 40'],
+  },
+  sonic_hedonist: {
+    id: 'sonic_hedonist',
+    name: 'The Sonic Hedonist',
+    emoji: '🎉',
+    gradient: 'linear-gradient(135deg, #FF2D78, #FF6B35)',
+    glowColor: 'rgba(255, 45, 120, 0.4)',
+    desc: 'Pure joy, pure pleasure, no apologies. Your music is a feast of the senses — catchy, feel-good, and unapologetically designed for maximum enjoyment.',
+    traits: ['Feel-Good First', 'Guilty Pleasure King', 'Joy Maximizer', 'Vibe Architect'],
+    alterEgo: {
+      name: 'Bliss Monroe',
+      tagline: 'Guilty pleasures are just pleasures with extra steps',
+      emoji: '✨',
+      bio: 'Bliss Monroe refuses to skip a bop on principle. Life is short, bangers are limited, and apologizing for loving a pop hit is not something they\'ve ever done.',
+      traits: ['🎉 Joy Engineer', '✨ Bop Collector', '🌟 Vibe Technician', '💃 Unapologetic'],
+    },
+    matches: ['danceability > 0.7', 'valence > 0.7'],
+  },
+};
+
+export const ARCHETYPE_ORDER = [
+  'sonic_hedonist',
+  'hype_machine',
+  'euphoric_escapist',
+  'brooding_poet',
+  'genre_nomad',
+  'introspective_drifter',
+  'underground_curator',
+  'nostalgic_soul',
+];
+
+// Genre groups for DNA analysis
+export const GENRE_MACRO_MAP = {
+  'Pop': ['pop', 'dance pop', 'electropop', 'synth-pop', 'teen pop', 'k-pop', 'art pop', 'indie pop'],
+  'Hip-Hop': ['hip hop', 'rap', 'trap', 'drill', 'r&b', 'soul', 'neo soul', 'conscious hip hop'],
+  'Rock': ['rock', 'alternative', 'indie rock', 'classic rock', 'punk', 'grunge', 'post-punk', 'math rock'],
+  'Electronic': ['electronic', 'edm', 'house', 'techno', 'drum and bass', 'dubstep', 'ambient', 'trance', 'lo-fi'],
+  'Metal': ['metal', 'heavy metal', 'death metal', 'black metal', 'metalcore', 'progressive metal'],
+  'Jazz & Soul': ['jazz', 'soul', 'funk', 'blues', 'gospel', 'neo soul', 'smooth jazz'],
+  'Classical': ['classical', 'orchestral', 'chamber music', 'opera', 'piano', 'baroque'],
+  'Latin': ['latin', 'reggaeton', 'salsa', 'bossa nova', 'flamenco', 'cumbia'],
+  'Folk & Country': ['folk', 'country', 'bluegrass', 'americana', 'singer-songwriter'],
+  'World': ['world music', 'afrobeats', 'reggae', 'ska', 'bollywood', 'african', 'celtic'],
+};
+
+export const NOSTALGIC_GENRES = [
+  'classic rock', 'oldies', 'soul', 'motown', 'disco', 'funk', 'classic r&b',
+  'blues', 'jazz', 'swing', '80s', '70s', '60s',
+];
+
+// Mood axis definitions
+export const MOOD_AXES = [
+  {
+    key: 'joy',
+    label: 'Joy Index',
+    emoji: '☀️',
+    gradient: 'linear-gradient(90deg, #FFD200, #FF6B6B)',
+    description: 'How happy your music is',
+    feature: 'valence',
+  },
+  {
+    key: 'intensity',
+    label: 'Intensity',
+    emoji: '⚡',
+    gradient: 'linear-gradient(90deg, #FF2D78, #FF6B35)',
+    description: 'Raw energy and power',
+    feature: 'energy',
+  },
+  {
+    key: 'creativity',
+    label: 'Creativity',
+    emoji: '🎨',
+    gradient: 'linear-gradient(90deg, #8B5CF6, #3DFFEC)',
+    description: 'Instrumental complexity and unpredictability',
+    feature: 'instrumentalness',
+    transform: v => Math.min(v * 2.5 + 0.2, 1), // boost since most pop is low
+  },
+  {
+    key: 'chill',
+    label: 'Chill Factor',
+    emoji: '🧊',
+    gradient: 'linear-gradient(90deg, #3DFFEC, #667eea)',
+    description: 'Acoustic and laid-back energy',
+    feature: 'acousticness',
+  },
+  {
+    key: 'crowd',
+    label: 'Crowd Energy',
+    emoji: '🎉',
+    gradient: 'linear-gradient(90deg, #F7971E, #FFD200)',
+    description: 'Danceability and social vibe',
+    feature: 'danceability',
+  },
+];
+
+// Genre → approximate mood feature weights (used by analyzer fallback)
+export const GENRE_MOOD_MAP = {
+  'pop':            { energy: 0.65, valence: 0.7,  danceability: 0.7  },
+  'hip hop':        { energy: 0.7,  valence: 0.55, danceability: 0.75 },
+  'rock':           { energy: 0.8,  valence: 0.45, danceability: 0.5  },
+  'electronic':     { energy: 0.8,  valence: 0.6,  danceability: 0.8  },
+  'metal':          { energy: 0.95, valence: 0.3,  danceability: 0.35 },
+  'jazz':           { energy: 0.35, valence: 0.6,  danceability: 0.45 },
+  'classical':      { energy: 0.25, valence: 0.5,  danceability: 0.2  },
+  'folk':           { energy: 0.35, valence: 0.55, danceability: 0.4  },
+  'latin':          { energy: 0.75, valence: 0.8,  danceability: 0.85 },
+  'ambient':        { energy: 0.2,  valence: 0.45, danceability: 0.25 },
+  'soul':           { energy: 0.5,  valence: 0.65, danceability: 0.6  },
+  'country':        { energy: 0.55, valence: 0.65, danceability: 0.55 },
+  'r&b':            { energy: 0.6,  valence: 0.65, danceability: 0.7  },
+  'afrobeats':      { energy: 0.8,  valence: 0.85, danceability: 0.9  },
+  'k-pop':          { energy: 0.75, valence: 0.75, danceability: 0.8  },
+};
